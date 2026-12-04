@@ -1,0 +1,22 @@
+﻿# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets / env
+.env
+.env.*
+
+# Logs / temp
+*.log
+*.tmp
+
+# Dependencies / build
+node_modules/
+__pycache__/
+dist/
+build/
