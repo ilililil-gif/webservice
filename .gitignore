@@ -20,3 +20,6 @@ node_modules/
 __pycache__/
 dist/
 build/
+
+# 보고서용 캡처 (제출은 PDF로)
+캡쳐/
